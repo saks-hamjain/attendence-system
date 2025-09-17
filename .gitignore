@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# FastAPI/SQLAlchemy
+instance/
+*.db
+*.sqlite3
+migrations/
+
+# Node/React
+node_modules/
+build/
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML/Notebooks
+*.ipynb_checkpoints
+*.npz
+
+# Others
+.idea/
+.vscode/
+*.swp
